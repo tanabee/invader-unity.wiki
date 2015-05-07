@@ -1,1 +1,1 @@
-Welcome to the Invader wiki!
+[仕様書](https://github.com/tanabee/Invader/wiki/仕様書)
